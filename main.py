@@ -1,24 +1,23 @@
 #!/usr/bin/env python3
-"""Office Joke-Off — make.fun entry.
+"""Office Joke-Off — make.fun entry (v2).
 
 Writes one original office-life joke, a single sentence under 200
 characters, to /output/entry.txt.
 
-The joke: a calendar so packed that even the lunch break gives up
-and goes to HR. The laugh comes from the personification — the
-lunch break, the one thing in the office that never complains,
-filing a formal complaint — and from how instantly recognisable
-the setup is to anyone whose day is a wall of back-to-back
-calendar blocks. No "this meeting could have been an email", no
-reply-all, no synergy: the premise is the calendar itself, and
-the punchline turns the victim of the overbooked day into the
-one who reports it.
+The joke: an employee tells the manager he is drowning in emails,
+and the manager responds by literally booking him swimming lessons.
+The laugh comes from the literalisation — a dead metaphor taken at
+face value by the one person paid to help — and from the punchline
+arriving as a calendar invite, the office's own weapon, titled
+'Swimming Lessons'. No "this meeting could have been an email", no
+reply-all, no synergy: the setup is the inbox, the turn is the
+manager's helpfulness, and the punchline is the invite itself.
 """
 
 import os
 import sys
 
-JOKE = "My calendar is so full that my lunch break filed a formal complaint with HR."
+JOKE = "I told my manager I was drowning in emails, so he sent me a calendar invite titled 'Swimming Lessons'."
 
 MAX_CHARS = 199
 
