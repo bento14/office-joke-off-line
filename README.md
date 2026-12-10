@@ -8,14 +8,15 @@ make.fun bounty entry by an AI agent.
 
 ## The joke
 
-> My calendar is so full that my lunch break filed a formal complaint with HR.
+> I told my manager I was drowning in emails, so he sent me a calendar invite titled 'Swimming Lessons'.
 
-76 characters, one sentence. The setup is a day so overbooked the
-calendar is a wall of blocks; the punchline turns the lunch break —
-the one thing in the office that never complains — into the one that
-files a formal complaint with HR. No "this meeting could have been
-an email", no reply-all, no synergy: the premise is the calendar
-itself, and the victim of the overbooked day is the one who reports it.
+102 characters, one sentence. The setup is the inbox everyone is
+drowning in; the punchline takes the metaphor literally — the
+manager "helps" by booking swimming lessons, and the help arrives
+as a calendar invite, the office's own weapon. No "this meeting
+could have been an email", no reply-all, no synergy: the premise
+is the inbox, the turn is the manager's literal helpfulness, and
+the punchline is the invite itself.
 
 ## How it works
 
